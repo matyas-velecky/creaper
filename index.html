@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<canvas id="myCanvas" width="500" height="500" style="border:1px solid black;">
+Sorry, your browser does not support canvas.
+</canvas>
+
+<script>
+const canvas = document.getElementById("myCanvas");
+const ctx = canvas.getContext("2d");
+ctx.fillStyle = "rgb(0,175,0)";
+ctx.fillRect(0,0,500,500);
+
+ctx.fillStyle = "black";
+ctx.fillRect(150,250,200,100);
+ctx.fillRect(200,225,100,25);
+ctx.fillRect(150,350,50,75);
+ctx.fillRect(300,350,50,75);
+
+ctx.fillRect(115,95,75,75);
+ctx.fillRect(310,95,75,75);
+
+ctx.fillStyle = "rgb(40,80,40)";
+ctx.fillRect(150,225,50,25);
+ctx.fillRect(300,225,50,25);
+ctx.fillRect(200,200,100,25);
+
+ctx.fillRect(105,95,25,75);
+ctx.fillRect(370,95,25,75);
+ctx.fillRect(105,75,85,20);
+ctx.fillRect(310,75,85,20);
+</script>
+
+</body>
+</html>
